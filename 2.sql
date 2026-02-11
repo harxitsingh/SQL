@@ -16,7 +16,7 @@ CREATE TABLE students (
 INSERT INTO students (name, age, course) VALUES
 ('Harshit', 20, 'CSE'),
 ('Rahul', 21, 'IT'),
-('Anjali', 19, 'ECE');
+('Anj', 19, 'ECE');
 
 -- Showing all students data
 SELECT * FROM students;
