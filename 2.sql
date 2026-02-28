@@ -1,4 +1,4 @@
--- Creating database for practice
+--- Creating database for practice
 CREATE DATABASE college_db;
 
 -- Selecting the database
